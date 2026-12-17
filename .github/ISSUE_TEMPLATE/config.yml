@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Frequently Asked Questions (FAQ)
+    url: https://github.com/Human-Money-Project/human-money-app/blob/HEAD/docs/faq/FAQ.md
+    about: Check common answers about vouchers, offline use, Web of Trust, and hosting.
+  - name: Security Vulnerability Report
+    url: https://github.com/Human-Money-Project/.github/blob/main/SECURITY.md
+    about: Do not report security issues publicly — use GitHub Private Vulnerability Reporting.
+  - name: Menschlich Miteinander Association
+    url: https://menschlich-miteinander.org/en/
+    about: Background on the non-profit association supporting HuMoCo.
